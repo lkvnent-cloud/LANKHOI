@@ -9,7 +9,7 @@ http://14.hls.gd/ch2036/mono.m3u8?token=adilgold.v2_40lfoiL9ysFKY9a42pHdYLuoWNV8
 #EXTVLCOPT:network-caching=1000
 http://14.hls.gd/ch2125/mono.m3u8?token=adilgold.v2_351jIXnt59kjBzg4VDPTo-AD37xfGhRZ75vHap7bIVRnDQZjkQoA4Isu_jr5l0h4DZLMeretBW79tw
 #EXTINF:-1 group-title="🔴 ⚽🏀🏐🥎 LKVNENT",| Tyc Sport Argentina ⚽
-http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:3F:0C:96&stream=1090711&extension=ts&play_token=jusk0cPyp1
+https://amg26268-amg26268c14-freelivesports-emea-10267.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg26268-sportsstudio-tycsports-freelivesportsemea/playlist.m3u8
 #EXTINF:-1 group-title="🔴 ⚽🏀🏐🥎 LKVNENT" tvg-logo="https://m.media-amazon.com/images/I/611NwkDJjOL.png", Barca TV ⚽
 http://14.hls.gd/ch1618/mono.m3u8?token=adilgold.v2_R-1I8gyjHkv52jOGIx2IwNvpZ7wNGqYceLbNfLjOMCznh1uJpjxrAKHk24YuSHlKph-44LSV6nuMfg
 #EXTINF:-1 group-title="🔴 ⚽🏀🏐🥎 LKVNENT" tvg-logo="https://m.media-amazon.com/images/I/611NwkDJjOL.png", MUTV ⚽
@@ -24,28 +24,34 @@ http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/2530/index.m3u8
 https://cdn.qd.je/163189/cctv5p
 #EXTINF:-1 group-title="🔴 ⚽🏀🏐🥎 LKVNENT",| CCTV16+
 https://cdn.qd.je/163189/cctv16
-#EXTINF:-1 group-title="🔴 ⚽🏀🏐🥎 LKVNENT" tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/er6tz11641505761.png",| SKYS F1
-http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:3F:0C:96&stream=1149423&extension=ts&play_token=1jkVQWGCqc
 #EXTINF:-1 group-title="🔴 ⚽🏀🏐🥎 LKVNENT" tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/er6tz11641505761.png",|  Max Sport 1 HD
-http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:3F:0C:96&stream=228727&extension=ts&play_token=mwh0b4DmEo
+http://tv.rapidiptv.tvip.xyz:80/KAD5v8fAxs302/OPTt9l072/107168
 #EXTINF:-1 group-title="🔴 ⚽🏀🏐🥎 LKVNENT" tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/8qhlj81641505795.png",| Max Sport 2 HD
-http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:3F:0C:96&stream=228726&extension=ts&play_token=1WFblY6SIm
+http://tv.rapidiptv.tvip.xyz:80/KAD5v8fAxs302/OPTt9l072/108325
 #EXTINF:-1 group-title="🔴 ⚽🏀🏐🥎 LKVNENT" tvg-logo="https://msatcable.com/wp-content/uploads/2023/05/xoceudhlccd61ha1z10u8orii5.png",|  Max Sport 4 HD
 http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:3F:0C:96&stream=228724&extension=ts&play_token=TJrfSv76Xi
 #EXTINF:-1 group-title="🔴 ⚽🏀🏐🥎 LKVNENT",| LA LIGA ESP
 http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/31823/index.m3u8
-#EXTINF:-1 group-title="🔴 ⚽🏀🏐🥎 LKVNENT",| Arena Premium 1 FHD HR
-http://tv.rapidiptv.tvip.xyz:80/KAD5v8fAxs302/OPTt9l072/92238
-#EXTINF:-1 group-title="🔴 ⚽🏀🏐🥎 LKVNENT",| STRINGSPORT TV
-http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/31563/index.m3u8
-#EXTINF:-1 group-title="🔴 ⚽🏀🏐🥎 LKVNENT",| SKY AU
-http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/2492/index.m3u8
-#EXTINF:-1 group-title="🔴 ⚽🏀🏐🥎 LKVNENT",| Fast Sports FHD AM
-http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/30199/index.m3u8
-#EXTINF:-1 group-title="🔴 ⚽🏀🏐🥎 LKVNENT",| Fast Sports 1 HD AM
-http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/30200/index.m3u8
-#EXTINF:-1 group-title="🔴 ⚽🏀🏐🥎 LKVNENT",| Fast Sports 2 HD AM
-http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/30201/index.m3u8
+#EXTINF:-1 group-title="🔴 ⚽🏀🏐🥎 LKVNENT",| SK 1 FHD HR
+http://tv.rapidiptv.tvip.xyz:80/KAD5v8fAxs302/OPTt9l072/17256
+#EXTINF:-1 group-title="🔴 ⚽🏀🏐🥎 LKVNENT",| SK 2 FHD HR
+http://tv.rapidiptv.tvip.xyz:80/KAD5v8fAxs302/OPTt9l072/17254
+#EXTINF:-1 group-title="🔴 ⚽🏀🏐🥎 LKVNENT",| SK 3 FHD HR
+http://tv.rapidiptv.tvip.xyz:80/KAD5v8fAxs302/OPTt9l072/17917
+#EXTINF:-1 group-title="🔴 ⚽🏀🏐🥎 LKVNENT",| SK 4 FHD HR
+http://tv.rapidiptv.tvip.xyz:80/KAD5v8fAxs302/OPTt9l072/17249
+#EXTINF:-1 group-title="🔴 ⚽🏀🏐🥎 LKVNENT",| SK 5 FHD HR
+http://tv.rapidiptv.tvip.xyz:80/KAD5v8fAxs302/OPTt9l072/17250
+#EXTINF:-1 group-title="🔴 ⚽🏀🏐🥎 LKVNENT",| SK 6 FHD HR
+http://tv.rapidiptv.tvip.xyz:80/KAD5v8fAxs302/OPTt9l072/17251
+#EXTINF:-1 group-title="🔴 ⚽🏀🏐🥎 LKVNENT",| SK 7 FHD HR
+http://tv.rapidiptv.tvip.xyz:80/KAD5v8fAxs302/OPTt9l072/132011
+#EXTINF:-1 group-title="🔴 ⚽🏀🏐🥎 LKVNENT",| SK 8 FHD HR
+http://tv.rapidiptv.tvip.xyz:80/KAD5v8fAxs302/OPTt9l072/132031
+#EXTINF:-1 group-title="🔴 ⚽🏀🏐🥎 LKVNENT",| SK 9 FHD HR
+http://tv.rapidiptv.tvip.xyz:80/KAD5v8fAxs302/OPTt9l072/132032
+#EXTINF:-1 group-title="🔴 ⚽🏀🏐🥎 LKVNENT",| SK 10 FHD HR
+http://tv.rapidiptv.tvip.xyz:80/KAD5v8fAxs302/OPTt9l072/132033
 #EXTINF:-1 group-title="🔴 ⚽🏀🏐🥎 LKVNENT",| DIGI Sport 2 HD RO
 http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/2522/index.m3u8
 #EXTINF:-1 group-title="🔴 ⚽🏀🏐🥎 LKVNENT",| DIGI Sport 1 HD RO
@@ -126,6 +132,8 @@ http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/19064/index.m3u8
 http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/30015/index.m3u8
 #EXTINF:-1 group-title="🔴 ⚽🏀🏐🥎 LKVNENT",| BEIN SPORTS XTRA ESP 4K 
 https://bein-esp-xumo.amagi.tv/playlistR720P.m3u8
+#EXTINF:-1 group-title="🔴 ⚽🏀🏐🥎 LKVNENT",| BEIN SPORTS
+http://bouygues.c1e.me:8080/SaadiElhaj/b8:bc:5b:c7:9d:05/239672
 #EXTINF:-1 group-title="🔴 ⚽🏀🏐🥎 LKVNENT",| Sport 1 HD IL
 http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/12249/index.m3u8
 #EXTINF:-1 group-title="🔴 ⚽🏀🏐🥎 LKVNENT",| Sport 2 HD IL
@@ -250,6 +258,8 @@ https://freem3u.xyz/api/live/play.m3u8?vid=151
 #EXTINF:-1 tvg-id="htv7hd" group-title="🔴🌐 ĐỊA PHƯƠNG" tvg-logo="https://img-zlr1.tv360.vn/image1/2020_09_23/1600822381421/47d2615f6141_640_360.png" catchup="append" catchup-days="2" catchup-source="https://tshift.fptplay.net/dvr/htv7hd_1000.stream/chunks_dvr_range-${start}-${offset}.m3u8", HTV7 - Báo và PTTH Thành Phố Hồ Chí Minh
 https://freem3u.xyz/api/live/play.m3u8?vid=193
 #EXTINF:-1 tvg-id="htvthethaohd" group-title="🔴🌐 ĐỊA PHƯƠNG" tvg-logo="https://img-zlr1.tv360.vn/image1/2023/04/03/16/1680514594557/ab2557f0b015_640_360.png" http://sv.cvtv.xyz:3000/mytvod.m3u8?id=18&time=${start}&offset=${duration}", HTV Thể Thao
+https://1011154949.vnns.net/CDN-FPT02/HTV-THETHAO-HD-1080p/playlist.m3u8
+#EXTINF:-1 tvg-id="htvthethaohd" group-title="🔴🌐 ĐỊA PHƯƠNG" tvg-logo="https://img-zlr1.tv360.vn/image1/2023/04/03/16/1680514594557/ab2557f0b015_640_360.png" http://sv.cvtv.xyz:3000/mytvod.m3u8?id=18&time=${start}&offset=${duration}", HTV Thể Thao HD
 https://vmttv.dpdns.org/tv360/?id=htv-the-thao
 #EXTINF:-1 tvg-id="htv9hd" group-title="🔴🌐 ĐỊA PHƯƠNG" tvg-logo="https://img-zlr1.tv360.vn/image1/2020_09_23/1600822390705/a9fc59138d3b_640_360.png" catchup="append" catchup-days="2" catchup-source="https://tshift.fptplay.net/dvr/htv9hd_1000.stream/chunks_dvr_range-${start}-${offset}.m3u8", HTV9 - Báo và PTTH Thành Phố Hồ Chí Minh
 https://freem3u.xyz/api/live/play.m3u8?vid=194
@@ -295,8 +305,12 @@ https://freem3u.xyz/api/live/play.m3u8?vid=49
 https://freem3u.xyz/api/live/play.m3u8?vid=80
 #EXTINF:-1 group-title="🔴🌐 ĐỊA PHƯƠNG", HUẾ TV - Báo và PTTH Huế 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
-#EXTVLCOPT:http-user-referer=https://huetv.com.vn/huetv-online
+#EXTVLCOPT:http-user-referer=https://huetv.com.vn/truyen-hinh
 https://live.huetv.com.vn/TRT-Online/chunklist.m3u8
+#EXTINF:-1 group-title="🔴🌐 ĐỊA PHƯƠNG", HUẾ TV HD - Báo và PTTH Huế 
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+#EXTVLCOPT:http-user-referer=https://huetv.com.vn/truyen-hinh
+https://live.huetv.com.vn/TRT-Online/playlist.m3u8
 #EXTINF:-1 group-title="🔴🌐 ĐỊA PHƯƠNG", QTTV - Báo và PTTH QUÃNG TRỊ
 https://tructuyen.baoquangtri.vn:5443/LiveApp/streams/20VcR6dL2B9Krwob13486956694488871.m3u8 
 #EXTINF:-1 group-title="🔴🌐 ĐỊA PHƯƠNG", BHTTV - Báo và PTTH Hà Tĩnh
@@ -440,26 +454,123 @@ https://freem3u.xyz/api/live/play.m3u8?vid=187
 https://freem3u.xyz/api/live/play.m3u8?vid=179
 #EXTINF:-1 group-title="🔴SCVcab", ON LIFE 
 https://freem3u.xyz/api/live/play.m3u8?vid=188
-#EXTINF:-1 group-title="🔴🌐LIVE SPORTS",| XL4
+#EXTINF:-1 tvg-id="360 Phim Việt" group-title="🔴360 Giải Trí" tvg-logo="https://img-zlr1.tv360.vn/image1/2026/04/07/15/1775549899305/f54a93a767c5_640_360.png", 360 Phim Việt
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
+https://vmttv.dpdns.org/tv360/?id=phim-viet
+#EXTINF:-1 tvg-id="360phimaumy" group-title="🔴360 Giải Trí" tvg-logo="https://img-zlr1.tv360.vn/image1/2026/04/09/08/1775697767861/9a6dc88794cf_640_360.png", 360 Phim Âu Mỹ
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
+https://vmttv.dpdns.org/tv360/?id=phim-au-my
+#EXTINF:-1 tvg-id="360hoathinh" group-title="🔴360 Giải Trí" tvg-logo="https://img-zlr1.tv360.vn/image1/2026/04/07/15/1775549978212/fcfc9c6d7919_640_360.png", 360 Hoạt hình
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
+https://vmttv.dpdns.org/tv360/?id=hoat-hinh
+#EXTINF:-1 tvg-id="360phimhoangu" group-title="🔴360 Giải Trí" tvg-logo="https://img-zlr1.tv360.vn/image1/2026/04/09/08/1775697736867/3854900b7263_640_360.png", 360 Phim Hoa Ngữ
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
+https://vmttv.dpdns.org/tv360/?id=360-hoa-ngu
+#EXTINF:-1 tvg-id="360hanhdongchaua" group-title="🔴360 Giải Trí" tvg-logo="https://img-zlr1.tv360.vn/image1/2026/04/08/10/1775617851169/1f38a5af77c1_640_360.png", 360 Hành Động Châu Á
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
+https://vmttv.dpdns.org/tv360/?id=360-hanh-dong-chau-a
+#EXTINF:-1 tvg-id="360kdrama" group-title="🔴360 Giải Trí" tvg-logo="https://img-zlr1.tv360.vn/image1/2026/04/09/21/1775744591740/79928f9b003f_640_360.png", 360 K-Drama
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
+https://vmttv.dpdns.org/tv360/?id=360-k-drama
+#EXTINF:-1 tvg-id="360haitinhcam" group-title="🔴360 Giải Trí" tvg-logo="https://img-zlr1.tv360.vn/image1/2026/04/13/13/1776063183880/03439dc9da19_640_360.png", 360 Hài - Tình Cảm
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
+https://vmttv.dpdns.org/tv360/?id=360-hai-tinh-cam
+#EXTINF:-1 tvg-id="360phimkinhdien" group-title="🔴360 Giải Trí" tvg-logo="https://img-zlr1.tv360.vn/image1/2026/04/13/13/1776063200976/6ced2ef539a4_640_360.png", 360 Phim Kinh Điển
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
+https://vmttv.dpdns.org/tv360/?id=360-phim-kinh-dien
+#EXTINF:-1 tvg-id="360anime" group-title="🔴360 Giải Trí" tvg-logo="https://img-zlr1.tv360.vn/image1/2026/04/13/13/1776063223569/462daff06d9d_640_360.png", 360 Anime
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
+https://vmttv.dpdns.org/tv360/?id=360-anime
+#EXTINF:-1 tvg-id="360thieunhi" group-title="🔴360 Giải Trí" tvg-logo="https://img-zlr1.tv360.vn/image1/2026/06/18/13/1781765362332/737c1501b0c5_640_360.png", 360 Thiếu Nhi
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
+https://vmttv.dpdns.org/tv360/?id=360-thieu-nhi
+#EXTINF:-1 tvg-id="360phim4k" group-title="🔴360 Giải Trí" tvg-logo="https://img-zlr1.tv360.vn/image1/2026/07/30/10/1785382803894/362700e9107b_640_360.png", 360 Phim 4K
+https://vmttv.dpdns.org/tv360/?id=360-phim-4k
+#EXTINF:-1 tvg-id="360mrbean" group-title="🔴360 Giải Trí" tvg-logo="https://img-evg1.tv360.vn/image1/2026/10/13/09/1791858821345/520250e785d1_640_360.png", 360 Mr.bean
+https://vmttv.dpdns.org/tv360/?id=360-mr-bean
+#EXTINF:-1 tvg-id="360doraemon" group-title="🔴360 Giải Trí" tvg-logo="https://img-evg1.tv360.vn/image1/2026/10/13/09/1791859203131/6878ad4f88c0_640_360.png", 360 Doraemon
+https://vmttv.dpdns.org/tv360/?id=360-doraemon
+#EXTINF:-1 tvg-id="360songkhoe" group-title="🔴360 Giải Trí" tvg-logo="https://img-evg1.tv360.vn/image1/2026/10/13/09/1791859801499/e3bcb47a3b1b_640_360.png", 360 Sống Khỏe
+https://vmttv.dpdns.org/tv360/?id=360-song-khoe
+#EXTINF:-1 group-title="⚽360 Thể Thao" tvg-logo=" https://img-zlr1.tv360.vn/image1/2026/04/15/22/177626841934/e289a43bd190_640_360.png", 360 C1 Châu Âu
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
+https://vmttv.dpdns.org/tv360/?id=360-c1-chau-au
+#EXTINF:-1 group-title="⚽360 Thể Thao" tvg-logo="https://img-zlr1.tv360.vn/image1/2026/04/15/23/1776269925378/3875f76de1cd_640_360.png", 360 C2 Châu Âu
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
+https://vmttv.dpdns.org/tv360/?id=360-c2-chau-au
+#EXTINF:-1 group-title="⚽360 Thể Thao" tvg-logo="https://img-zlr1.tv360.vn/image1/2026/04/15/23/1776269965595/9f150757c9e3_640_360.png", 360 C3 Châu Âu
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
+https://vmttv.dpdns.org/tv360/?id=360-c3-chau-au
+#EXTINF:-1 group-title="⚽360 Thể Thao" tvg-logo="https://img-zlr1.tv360.vn/image1/2026/04/16/00/1776274695415/4b2703dbb4c4_640_360.png", 360 Thể Thao Châu Á
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
+https://vmttv.dpdns.org/tv360/?id=360-the-thao-chau-a
+#EXTINF:-1 group-title="⚽360 Thể Thao" tvg-logo="https://img-zlr1.tv360.vn/image1/2026/04/15/23/1776269172914/ceaa765c5dbe_640_360.png", 360 Công Thức 1
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
+https://vmttv.dpdns.org/tv360/?id=360-cong-thuc-1
+#EXTINF:-1 group-title="⚽360 Thể Thao" tvg-logo="https://img-zlr1.tv360.vn/image1/2026/04/16/08/1776301510855/e14eaed5c4d8_640_360.png", 360 Bundesliga
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
+https://vmttv.dpdns.org/tv360/?id=360-bundesliga
+#EXTINF:-1 group-title="⚽360 Thể Thao" tvg-logo="https://img-zlr1.tv360.vn/image1/2026/04/16/14/1776326073777/e6e315b781fb_640_360.png", 360 Golf
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
+https://vmttv.dpdns.org/tv360/?id=360-golf
+#EXTINF:-1 group-title="⚽360 Thể Thao" tvg-logo="https://img-zlr1.tv360.vn/image1/2026/04/16/15/177632805669/a8c9881d6b08_640_360.png", 360 Tennis
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
+https://vmttv.dpdns.org/tv360/?id=360-tennis
+#EXTINF:-1 group-title="🔴🌐LIVE SPORTS",| SOLO SPORT 1
+http://bouygues.c1e.me:8080/SaadiElhaj/b8:bc:5b:c7:9d:05/250002
+#EXTINF:-1 group-title="🔴🌐LIVE SPORTS",| SOLO SPORT 2
+http://bouygues.c1e.me:8080/SaadiElhaj/b8:bc:5b:c7:9d:05/250006
+#EXTINF:-1 group-title="🔴🌐LIVE SPORTS",| SOLO SPORT 3
+http://bouygues.c1e.me:8080/SaadiElhaj/b8:bc:5b:c7:9d:05/250010
+#EXTINF:-1 group-title="🔴🌐LIVE SPORTS",| SOLO SPORT 4
+http://bouygues.c1e.me:8080/SaadiElhaj/b8:bc:5b:c7:9d:05/250014
+#EXTINF:-1 group-title="🔴🌐LIVE SPORTS",| SOLO SPORT 5
+http://bouygues.c1e.me:8080/SaadiElhaj/b8:bc:5b:c7:9d:05/250018
+#EXTINF:-1 group-title="🔴🌐LIVE SPORTS",| Cosmote Sport 1 HD GR
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PVFZ87KXVB7CRKU5522SXEKT/31578/index.m3u8
+#EXTINF:-1 group-title="🔴🌐LIVE SPORTS",| Cosmote Sport 2 HD GR
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PVFZ87KXVB7CRKU5522SXEKT/31579/index.m3u8
+#EXTINF:-1 group-title="🔴🌐LIVE SPORTS",| Cosmote Sport 3 HD GR
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PVFZ87KXVB7CRKU5522SXEKT/31581/index.m3u8
+#EXTINF:-1 group-title="🔴🌐LIVE SPORTS",| Cosmote Sport 4 HD GR
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PVFZ87KXVB7CRKU5522SXEKT/31582/index.m3u8
+#EXTINF:-1 group-title="🔴🌐LIVE SPORTS",| Cosmote Sport 5 HD GR
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PVFZ87KXVB7CRKU5522SXEKT/31583/index.m3u8
+#EXTINF:-1 group-title="🔴🌐LIVE SPORTS",| Cosmote Sport 6 HD GR
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PVFZ87KXVB7CRKU5522SXEKT/31584/index.m3u8
+#EXTINF:-1 group-title="🔴🌐LIVE SPORTS",| Cosmote Sport 7 HD GR
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PVFZ87KXVB7CRKU5522SXEKT/31585/index.m3u8
+#EXTINF:-1 group-title="🔴🌐LIVE SPORTS",| Cosmote Sport 8 HD GR
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PVFZ87KXVB7CRKU5522SXEKT/31586/index.m3u8
+#EXTINF:-1 group-title="🔴🌐LIVE SPORTS",| Cosmote Sport 9 HD GR
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PVFZ87KXVB7CRKU5522SXEKT/31587/index.m3u8
+#EXTINF:-1 group-title="🔴🌐LIVE SPORTS",| Cosmote Sport Highlights HD GR
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PVFZ87KXVB7CRKU5522SXEKT/31588/index.m3u8
+#EXTINF:-1 group-title="🔴🌐LIVE SPORTS",| XL40
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
 #EXTVLCOPT:network-caching=1000
-https://live1.quickscoreboardz.com/live/channel4.flv?wsSecret=4140a7a30332b483d8b70004d54f83c1&wsABSTime=1793310350
-#EXTINF:-1 group-title="🔴🌐LIVE SPORTS",| XL30
+https://live1.quickscoreboardz.com/live/channel40.flv?wsSecret=bbe3b0e1113fd5d11b1d2b43e7d39c28&wsABSTime=1794348006
+#EXTINF:-1 group-title="🔴🌐LIVE SPORTS",| XL41
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
 #EXTVLCOPT:network-caching=1000
-https://live1.quickscoreboardz.com/live/channel30.flv?wsSecret=973af7c55bb5f57c4aa44afb3266eb83&wsABSTime=1793310400
-#EXTINF:-1 group-title="🔴🌐LIVE SPORTS",| XL32
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-#EXTVLCOPT:network-caching=1000
-https://live1.quickscoreboardz.com/live/channel32.flv?wsSecret=665b873781680b88e998835aa86df851&wsABSTime=1793312320
+https://live1.quickscoreboardz.com/live/channel41.flv?wsSecret=7343b6fa4b7380c2f969429b1ccb0527&wsABSTime=1794248029
 #EXTINF:-1 group-title="🔴🌐LIVE SPORTS",| XL42
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
 #EXTVLCOPT:network-caching=1000
 https://live1.quickscoreboardz.com/live/channel42.flv?wsSecret=261413573cd095d9b59223fa7d69735a&wsABSTime=1793309623
+#EXTINF:-1 group-title="🔴🌐LIVE SPORTS",| XL43
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
+#EXTVLCOPT:network-caching=1000
+https://live1.quickscoreboardz.com/live/channel40.flv?wsSecret=bbe3b0e1113fd5d11b1d2b43e7d39c28&wsABSTime=1794348006
+#EXTINF:-1 group-title="🔴🌐LIVE SPORTS",| XL44
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
+#EXTVLCOPT:network-caching=1000
+https://live1.quickscoreboardz.com/live/channel44.flv?wsSecret=1a0b40256157a685e98722d608df211e&wsABSTime=1794348164
 #EXTINF:-1 group-title="🔴🌐LIVE SPORTS",| XL45
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
@@ -530,16 +641,16 @@ https://pull.niur.live/live/stream-356042_lhd.m3u8?txSecret=2420b481b91ed9ed62ec
 https://pull.niues.live/live/stream-9912115_lhd.m3u8?auth_key=1791790145-0-0-9d5442a8cd9729de0e4a1af2431a5945
 #EXTINF:-1 group-title="🏀 BASKETBALL", | BLV HUNTER
 https://pull.niur.live/live/stream-558264_lhd.m3u8?txSecret=ed8e2faa21e825f9c21a08320a8674e0&txTime=6acce4be
-#EXTINF:-1 group-title="🏀 BASKETBALL", | BLV KING
-https://pull.niues.live/live/stream-9912099_lhd.m3u8?auth_key=1791974249-0-0-9e49718de9801ae3e0bbb9a4cb630e6a
+#EXTINF:-1 group-title="🏀 BASKETBALL", | BLV ZERO
+https://pull.niues.live/live/stream-9912099_lhd.m3u8?auth_key=1794394713-0-0-0b341d7fff1332d40542440fd0c688a4
 #EXTINF:-1 group-title="🏀 BASKETBALL", | BLV COZY
-https://live05.yefpwmc.app/live/87379114_tsc.m3u8
+https://live05.wecile.app/live/87379114.m3u8
 #EXTINF:-1 group-title="🏀 BASKETBALL", | BLV POCARI
-https://live05.yefpwmc.app/live/19919577_tsc.m3u8
+https://live05.wecile.app/live/19919577.m3u8
 #EXTINF:-1 group-title="🏀 BASKETBALL", | BLV ROCKSTAR
-https://live05.yefpwmc.app/live/82054853_tsc.m3u8
+https://live05.wecile.app/live/82054853.m3u8
 #EXTINF:-1 group-title="🏀 BASKETBALL", | BLV 247
-https://live05.yefpwmc.app/live/90865415_tsc.m3u8 
+https://live05.wecile.app/live/90865415.m3u8 
 #EXTINF:-1 group-title="🏀 BASKETBALL", | BLV ALAN
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
@@ -567,18 +678,6 @@ http://tv.rapidiptv.tvip.xyz:80/KAD5v8fAxs302/OPTt9l072/17257
 http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/6825/index.m3u8
 #EXTINF:-1 group-title="🏀 BASKETBALL",  | S SPORT 2
 http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/6828/index.m3u8
-#EXTINF:-1 group-title="🏐 VOLLEYBALL", | BLV KAKA
-#EXTVLCOPT:http-referrer=https://khandaia.one/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
-https://play.saigon8386.live/live_5afc467f34a4a65b/live_5afc467f34a4a65b@saigon8386.m3u8
-#EXTINF:-1 group-title="🏐 VOLLEYBALL", | BLV KKK
-#EXTVLCOPT:http-referrer=https://khandaia.one/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36
-https://play.saigon8386.live/live_5afc467f34a4a65b/index.m3u8
-#EXTINF:-1 group-title="🏐 VOLLEYBALL", | BLV LAVIE
-#EXTVLCOPT:http-referrer=https://khandaia.one/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
-https://gn-live.saigon999.live/123lavie/123lavie@hnstream.m3u8
 #EXTINF:-1 group-title="🏐 VOLLEYBALL", | BLV RICKY
 #EXTVLCOPT:http-referrer=https://vip3.saoketv40.xyz/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
@@ -602,12 +701,16 @@ https://live1.quickscoreboardz.com/live/channel81.flv?wsSecret=ec0047edda1fe2b0c
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
 #EXTVLCOPT:network-caching=1000
 https://live1.quickscoreboardz.com/live/channel80.flv?wsSecret=795aec0c78bf2504c827e5236fe0b33e&wsABSTime=1793098547
-#EXTINF:-1 group-title="🏐 VOLLEYBALL" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Polsat_Sport_1_2024.svg/250px-Polsat_Sport_1_2024.svg.png", Polsat Sport 1
-http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:3F:0C:96&stream=1729162&extension=ts&play_token=9JXfYd9pyq
-#EXTINF:-1 group-title="🏐 VOLLEYBALL" tvg-logo="https://ipla-e2-42.pluscdn.pl/p/cms_thumbnails/qx/qxn4b9d2175hjjvvy4ehpa92nztaynba.png", Polsat Sport 2
-http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:3F:0C:96&stream=1729164&extension=ts&play_token=vFbihF9Rmr
-#EXTINF:-1 group-title="🏐 VOLLEYBALL" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Polsat_Sport_3_2024.svg/250px-Polsat_Sport_3_2024.svg.png", Polsat Sport 3
-http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:3F:0C:96&stream=1729168&extension=ts&play_token=ThvjYQPppG
+#EXTINF:-1 group-title="🏐 VOLLEYBALL", |XL82
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
+#EXTVLCOPT:network-caching=1000
+https://live1.quickscoreboardz.com/live/channel82.flv?wsSecret=1b2f9c0a26960d40eb6c779ca0afe60e&wsABSTime=1794348311
+#EXTINF:-1 group-title="🏐 VOLLEYBALL", |XL83
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
+#EXTVLCOPT:network-caching=1000
+https://live1.quickscoreboardz.com/live/channel83.flv?wsSecret=d0d70350be2cacdb62e0297ac0a21b07&wsABSTime=1794348424
 #EXTINF:-1 group-title="🏐 VOLLEYBALL", |Polsat Sport 1 HD PL
 http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/7296/index.m3u8
 #EXTINF:-1 group-title="🏐 VOLLEYBALL", |Polsat Sport 2 HD PL
@@ -656,6 +759,10 @@ https://amg01470-amg01470c1-freelivesports-emea-9021.playouts.now.amagi.tv/playl
 https://amg01935-amg01935c1-amgplt0165.playout.now3.amagi.tv/playlist.m3u8 
 #EXTINF:-1 group-title="🥎 TENNIS", | PICKLE TV 
 https://fce26776.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U3BvcnRzVHJpYmFsLWV1X1BpY2tsZVRWX0hMUw/playlist.m3u8
+#EXTINF:-1 group-title="🔴 COMBAT", UFC HD
+http://bouygues.c1e.me:8080/SaadiElhaj/b8:bc:5b:c7:9d:05/250022
+#EXTINF:-1 group-title="🔴 COMBAT", WWE HD
+http://bouygues.c1e.me:8080/SaadiElhaj/b8:bc:5b:c7:9d:05/250030
 #EXTINF:-1 group-title="🔴 COMBAT", Polsat Sport Fight HD PL
 http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/7311/index.m3u8
 #EXTINF:-1 group-title="🔴 COMBAT", ARENA Boxing
@@ -697,7 +804,7 @@ https://dbrb49pjoymg4.cloudfront.net/10001/99991278/hls/playlist.m3u8?ads.xumo_c
 https://dbrb49pjoymg4.cloudfront.net/10001/99991341/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99991341
 #EXTINF:-1 group-title="🔴 COMBAT", MMA Junkie
 https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/mma-junkie/master.m3u8
-#EXTINF:-1 group-title="🔴 COMBAT", SPORT KLUB FIGHT
+#EXTINF:-1 group-title="🔴 COMBAT", SK FIGHT
 http://line.8kultradnscloud.ru:80/play/live.php?mac=00:1B:79:22:1F:AE&stream=1981104&extension=ts
 #EXTINF:-1 group-title="🔴 COMBAT", BEIN SPORT SP
 http://planettvweb.com:8091/pablotorres/Ferpab8719/12051
@@ -751,54 +858,42 @@ https://cdn.livega.tv/live/00a2f7fc549fc71336f7e38b3f5082fe/index.m3u8
 https://cdn.livega.tv/live/8eef6cecd0622651b5c666b1dfea552d/index.m3u8
 #EXTINF:-1 group-title="🔴 BADMINTON vs POOL", SABong 6
 https://cdn.livega.tv/live/dc09d2cf9561f03e6ab63583a1724dfc/index.m3u8
-#EXTINF:-1 group-title="⚽🏐 TRÀ ĐÁ TV", LÒ A BÉO
-#EXTVLCOPT:http-referrer=https://tradatv.live/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://tradatv-s1.b-cdn.net/live/loabeo_s111a37cbe.m3u8
 #EXTINF:-1 group-title="⚽🏐 TRÀ ĐÁ TV", LÒ A CHIM
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://tradatv.live/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://tradatv-s1.b-cdn.net/live/loachim_s13236d6ee.m3u8
-#EXTINF:-1 group-title="⚽🏐 TRÀ ĐÁ TV", LÒ A LỨNG
+https://tradatv-s2.b-cdn.net/live/loachim_s21a562bb4.m3u8
+#EXTINF:-1 group-title="⚽🏐 TRÀ ĐÁ TV", LÒ A LỬNG
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://tradatv.live/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://tradatv-s1.b-cdn.net/live/loaphe_s117488c70.m3u8
+https://tradatv-s2.b-cdn.net/live/loalung_s2c4a3885b.m3u8
 #EXTINF:-1 group-title="⚽🏐 TRÀ ĐÁ TV", LÒ A LONG
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://tradatv.live/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://tradatv-s1.b-cdn.net/live/loalong_s1c94c92b1.m3u8
+https://tradatv-s2.b-cdn.net/live/loalong_s29809fd2b.m3u8
 #EXTINF:-1 group-title="⚽🏐 TRÀ ĐÁ TV", LÒ A MÌN
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://tradatv.live/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://tradatv-s1.b-cdn.net/live/loamin_s1870c31ff.m3u8
-#EXTINF:-1 group-title="⚽🏐 TRÀ ĐÁ TV", LÒ NGỌC NĂNG
-#EXTVLCOPT:http-referrer=https://tradatv.live/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://tradatv-s1.b-cdn.net/live/lothingocnang_s100fcb2bd.m3u8
+https://tradatv-s2.b-cdn.net/live/loamin_s252f8f4c5.m3u8
 #EXTINF:-1 group-title="⚽🏐 TRÀ ĐÁ TV", LÒ A PÁO
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://tradatv.live/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://tradatv-s1.b-cdn.net/live/loapao_s19709a48f.m3u8
-#EXTINF:-1 group-title="⚽🏐 TRÀ ĐÁ TV", LÒ A PHÁO
-#EXTVLCOPT:http-referrer=https://tradatv.live/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://tradatv-s1.b-cdn.net/live/loaphao_s187d33429.m3u8
-#EXTINF:-1 group-title="⚽🏐 TRÀ ĐÁ TV", LÒ A SẤY
-#EXTVLCOPT:http-referrer=https://tradatv.live/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://tradatv-s1.b-cdn.net/live/loasay_s1ca2b815c.m3u8
-#EXTINF:-1 group-title="⚽🏐 TRÀ ĐÁ TV", LÒ A TAO
-#EXTVLCOPT:http-referrer=https://tradatv.live/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://tradatv-s1.b-cdn.net/live/loatao_s194684dd0.m3u8
+https://tradatv-s2.b-cdn.net/live/loapao_s2e1963d01.m3u8
 #EXTINF:-1 group-title="⚽🏐 TRÀ ĐÁ TV", LÒ A TÀY
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://tradatv.live/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://tradatv-s1.b-cdn.net/live/loatay_s1593e96cb.m3u8
+https://tradatv-s2.b-cdn.net/live/loatay_s25ccbf9a5.m3u8
 #EXTINF:-1 group-title="⚽🏐 TRÀ ĐÁ TV", LÒ A TÔN
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://tradatv.live/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://tradatv-s1.b-cdn.net/live/loaton_s18655cdd8.m3u8
+https://tradatv-s2.b-cdn.net/live/loaton_s2619d22b3.m3u8
+#EXTINF:-1 group-title="⚽🏐 TRÀ ĐÁ TV", LÒ A PHÁO
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://tradatv.live/
+https://tradatv-s2.b-cdn.net/live/loaphao_s257501797.m3u8
+#EXTINF:-1 group-title="⚽🏐 TRÀ ĐÁ TV", LÒ A KA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://tradatv.live/
+https://tradatv-s2.b-cdn.net/live/loaka_s23fff0a7e.m3u8
 #EXTINF:-1 group-title="⚽ 🏐 SAO CHUỐI TV", RICKY
 #EXTVLCOPT:http-referrer=https://vip3.saoketv40.xyz/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
@@ -855,6 +950,10 @@ https://gckc0525.edgemaxcdn.org/live/chuoito/playlist.m3u8
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://gckc0525.edgemaxcdn.org/live/chuoila/playlist.m3u8
+#EXTINF:-1 group-title="⚽ 🏐 SAO CHUỐI TV", Chuối Lửa
+#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://gckc0525.edgemaxcdn.org/live/chuoilua/playlist.m3u8
 #EXTINF:-1 group-title="⚽ 🏐 SAO CHUỐI TV", Chuối Nhỏ
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
@@ -1097,7 +1196,7 @@ https://live2.jorvakstreamcache.com/live/channel28.flv
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
 #EXTVLCOPT:network-caching=1000
 https://live2.jorvakstreamcache.com/live/channel29.flv
-#EXTINF:-1 group-title="⚽ XÔI LẠC TV", 🟢 MARTY 30  
+#EXTINF:-1 group-title="⚽ XÔI LẠC TV", 🟢 🎮MARTY 30  
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
 #EXTVLCOPT:network-caching=1000
@@ -1117,256 +1216,170 @@ https://live2.jorvakstreamcache.com/live/channel32.flv
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
 #EXTVLCOPT:network-caching=1000
 https://live2.jorvakstreamcache.com/live/channel33.flv
-#EXTINF:0, 🟢 21:00 25/10 ⚽ Manchester Utd vs Bournemouth (BLV Khô Cay) [hls] 
-#EXTVLCOPT:http-referrer=https://khoga1.live/
-#EXTVLCOPT:network-caching=1000
-https://livecdn321.cdnfastter.xyz/live/live_753c90457f/index.m3u8?token=2DSSWeXAxyGpTCzUauOg-F4WPR6MfTkyCr51jCWcnQ0&expires=1852800615
-#EXTINF:0, 🟢 21:00 25/10 ⚽ Manchester Utd vs Bournemouth (BLV Khô Cay) [flv] 
-#EXTVLCOPT:http-referrer=https://khoga1.live/
-#EXTVLCOPT:network-caching=1000
-rtmp://rtmp.cdnfastter.xyz/live/live_753c90457f?expire=1852800615&sign=2490e3636f03e8a305e86f545ec2c19d
-#EXTINF:0, 🟢 02:00 27/10 ⚽ Lễ Trao Giải vs Quả Bóng Vàng 2026 (BLV Tam Mao) [hls] 
-#EXTVLCOPT:http-referrer=https://khoga1.live/
-#EXTVLCOPT:network-caching=1000
-https://livecdn321.cdnfastter.xyz/live/live_65629930db/index.m3u8?token=daKfQOAqMEgkhrfCGDxiHdGWXsymB2dcncgmNkMoACY&expires=1852800615
-#EXTINF:0, 🟡 18:00 02/11 ⚽ Kryvbas vs Dyn. Kyiv (BLV Xôi Gấc) [hls] 
-#EXTVLCOPT:http-referrer=https://khoga1.live/
-#EXTVLCOPT:network-caching=1000
-https://livecdn321.cdnfastter.xyz/live/live_5e3f2549e4/index.m3u8?token=pCk_XLBJTDboKaC3LME17XPjU4pgaPXEOkc_CroCj0U&expires=1852800615
-#EXTINF:0, 🟡 18:00 02/11 ⚽ Kryvbas vs Dyn. Kyiv (BLV Xôi Gấc) [flv] 
-#EXTVLCOPT:http-referrer=https://khoga1.live/
-#EXTVLCOPT:network-caching=1000
-https://live.khoga.space/live/livehub11.flv
-#EXTINF:0, 19:00 02/11 ⚽ Chonburi vs Pathum United (BLV Tam Mao) [hls] 
-#EXTVLCOPT:http-referrer=https://khoga1.live/
-#EXTVLCOPT:network-caching=1000
-https://livecdn321.cdnfastter.xyz/live/live_65629930db/index.m3u8?token=daKfQOAqMEgkhrfCGDxiHdGWXsymB2dcncgmNkMoACY&expires=1852800615
-#EXTINF:0, 20:45 02/11 ⚽ Pakhtakor vs Al Nassr (BLV Khô Chè) [hls] 
-#EXTVLCOPT:http-referrer=https://khoga1.live/
-#EXTVLCOPT:network-caching=1000
-https://livecdn321.cdnfastter.xyz/live/live_a7657aeb05/index.m3u8?token=JhV-r8e3ccnFy-WcOqY4LotVZyi-effj_AKbg9uCVjU&expires=1852800615
-#EXTINF:0, 22:00 02/11 ⚽ Krylya Sovetov vs Zenit (BLV Xôi Gấc) [hls] 
-#EXTVLCOPT:http-referrer=https://khoga1.live/
-#EXTVLCOPT:network-caching=1000
-https://livecdn321.cdnfastter.xyz/live/live_5e3f2549e4/index.m3u8?token=pCk_XLBJTDboKaC3LME17XPjU4pgaPXEOkc_CroCj0U&expires=1852800615
-#EXTINF:0, 22:00 02/11 ⚽ Krylya Sovetov vs Zenit (BLV Xôi Gấc) [flv] 
-#EXTVLCOPT:http-referrer=https://khoga1.live/
-#EXTVLCOPT:network-caching=1000
-https://live.khoga.space/live/livehub11.flv
-#EXTINF:0, 23:00 02/11 ⚽ Al-Sadd vs Al Ahli SC (BLV Khô Cá) [hls] 
-#EXTVLCOPT:http-referrer=https://khoga1.live/
-#EXTVLCOPT:network-caching=1000
-https://livecdn321.cdnfastter.xyz/live/live_062e5de010/index.m3u8?token=M6vDly-jvMUtRrO3xVQUwWJozWVPDQ0yVqDBWtZUbgM&expires=1852800615
-#EXTINF:0, 23:00 02/11 ⚽ Al-Sadd vs Al Ahli SC (BLV Khô Mật) [hls] 
-#EXTVLCOPT:http-referrer=https://khoga1.live/
-#EXTVLCOPT:network-caching=1000
-https://livecdn321.cdnfastter.xyz/live/live_b30ba5315c/index.m3u8?token=ZNaU8SPI--3-JASIZXv-JImAVGukJOEv6T9_GMWMfU0&expires=1852800615
-#EXTINF:0, 23:00 02/11 ⚽ Al-Sadd vs Al Ahli SC (BLV Khô Mật) [flv] 
-#EXTVLCOPT:http-referrer=https://khoga1.live/
-#EXTVLCOPT:network-caching=1000
-https://live.khoga.space/live/livehub13.flv
-#EXTINF:0, 23:00 02/11 ⚽ Al Wasl vs Al Quwa Al Jawiya (BLV Tam Mao) [hls] 
-#EXTVLCOPT:http-referrer=https://khoga1.live/
-#EXTVLCOPT:network-caching=1000
-https://livecdn321.cdnfastter.xyz/live/live_65629930db/index.m3u8?token=daKfQOAqMEgkhrfCGDxiHdGWXsymB2dcncgmNkMoACY&expires=1852800615
-#EXTINF:0, 23:00 02/11 ⚽ Tractor vs Neftchi Fargona (BLV Khô Cay) [hls] 
-#EXTVLCOPT:http-referrer=https://khoga1.live/
-#EXTVLCOPT:network-caching=1000
-https://livecdn321.cdnfastter.xyz/live/live_753c90457f/index.m3u8?token=2DSSWeXAxyGpTCzUauOg-F4WPR6MfTkyCr51jCWcnQ0&expires=1852800615
-#EXTINF:0, 23:00 02/11 ⚽ Tractor vs Neftchi Fargona (BLV Khô Cay) [flv] 
-#EXTVLCOPT:http-referrer=https://khoga1.live/
-#EXTVLCOPT:network-caching=1000
-rtmp://rtmp.cdnfastter.xyz/live/live_753c90457f?expire=1852800615&sign=2490e3636f03e8a305e86f545ec2c19d
-#EXTINF:0, 23:00 02/11 ⚽ Inter Turku vs Gnistan (BLV Xôi Bắp) [hls] 
-#EXTVLCOPT:http-referrer=https://khoga1.live/
-#EXTVLCOPT:network-caching=1000
-https://livecdn321.cdnfastter.xyz/live/live_9f71176d0e/index.m3u8?token=3MXeEPMRAVdl2yR_TeoKTStkQwOepkXuIthvlnr9Bdw
-#EXTINF:0, 23:00 02/11 ⚽ Inter Turku vs Gnistan (BLV Xôi Bắp) [flv] 
-#EXTVLCOPT:http-referrer=https://khoga1.live/
-#EXTVLCOPT:network-caching=1000
-https://livecdn321.cdnfastter.xyz/live/live_9f71176d0e/index.m3u8?token=3MXeEPMRAVdl2yR_TeoKTStkQwOepkXuIthvlnr9Bdw&expires=1852800615
-#EXTINF:0, 23:00 02/11 ⚽ VPS vs HJK (BLV Xôi Xoài) [hls] 
-#EXTVLCOPT:http-referrer=https://khoga1.live/
-#EXTVLCOPT:network-caching=1000
-https://livecdn321.cdnfastter.xyz/live/live_09982ecf49/index.m3u8?token=5VclvTpM2E-bfUL2cfww643kT_KZYDbKiUUT4C8ng8o&expires=1852800615
 #EXTINF:-1 group-title="⚽ 🏀 COLA TV", COZY
-https://live05.yefpwmc.app/live/87379114_tsc.m3u8
+https://live05.wecile.app/live/87379114.m3u8
 #EXTINF:-1 group-title="⚽ 🏀 COLA TV", FANTA
-https://live05.yefpwmc.app/live/71426314_tsc.m3u8
+https://live05.wecile.app/live/71426314.m3u8
 #EXTINF:-1 group-title="⚽ 🏀 COLA TV", AQUA
-https://live05.yefpwmc.app/live/18812304_tsc.m3u8
+https://live05.wecile.app/live/18812304.m3u8
 #EXTINF:-1 group-title="⚽ 🏀 COLA TV", LAVIE
-https://live05.yefpwmc.app/live/90725470_tsc.m3u8
+https://live05.wecile.app/live/90725470.m3u8
 #EXTINF:-1 group-title="⚽ 🏀 COLA TV", MONSTER 
-https://live05.yefpwmc.app/live/75915087_tsc.m3u8 
+https://live05.wecile.app/live/75915087.m3u8 
 #EXTINF:-1 group-title="⚽ 🏀 COLA TV", MUONTAIN DEW 
-https://live05.yefpwmc.app/live/87547578_tsc.m3u8 
+https://live05.wecile.app/live/87547578.m3u8 
 #EXTINF:-1 group-title="⚽ 🏀 COLA TV", PEPSI
-https://live05.yefpwmc.app/live/43612277_tsc.m3u8
+https://live05.wecile.app/live/43612277.m3u8
 #EXTINF:-1 group-title="⚽ 🏀 COLA TV", REDBULL
-https://live05.yefpwmc.app/live/14830711_tsc.m3u8
+https://live05.wecile.app/live/14830711.m3u8
 #EXTINF:-1 group-title="⚽ 🏀 COLA TV", REVIVE
-https://live05.yefpwmc.app/live/33982309_tsc.m3u8
+https://live05.wecile.app/live/33982309.m3u8
 #EXTINF:-1 group-title="⚽ 🏀 COLA TV", ROCKSTAR
-https://live05.yefpwmc.app/live/82054853_tsc.m3u8
+https://live05.wecile.app/live/82054853.m3u8
 #EXTINF:-1 group-title="⚽ 🏀 COLA TV", POCARI 
-https://live05.yefpwmc.app/live/19919577_tsc.m3u8
+https://live05.wecile.app/live/19919577.m3u8
 #EXTINF:-1 group-title="⚽ 🏀 COLA TV", SAMURAI 
-https://live05.yefpwmc.app/live/07808742_tsc.m3u8
+https://live05.wecile.app/live/07808742.m3u8
 #EXTINF:-1 group-title="⚽ 🏀 COLA TV", SODA 
-https://live05.yefpwmc.app/live/02456966_tsc.m3u8
+https://live05.wecile.app/live/02456966.m3u8
 #EXTINF:-1 group-title="⚽ 🏀 COLA TV", SPRITE 
-https://live05.yefpwmc.app/live/75748097_tsc.m3u8
+https://live05.wecile.app/live/75748097.m3u8
 #EXTINF:-1 group-title="⚽ 🏀 COLA TV", STING 
-https://live05.yefpwmc.app/live/14707124_tsc.m3u8 
+https://live05.wecile.app/live/14707124.m3u8 
 #EXTINF:-1 group-title="⚽ 🏀 COLA TV", TEPPY++ 
-https://live05.yefpwmc.app/live/33860426_tsc.m3u8
+https://live05.wecile.app/live/33860426.m3u8
 #EXTINF:-1 group-title="⚽ 🏀 COLA TV", WARRIOR 
-https://live05.yefpwmc.app/live/97885009_tsc.m3u8 
+https://live05.wecile.app/live/97885009.m3u8 
 #EXTINF:-1 group-title="⚽ 🏀 COLA TV", 7 UP 
-https://live05.yefpwmc.app/live/78905744_tsc.m3u8 
+https://live05.wecile.app/live/78905744.m3u8 
 #EXTINF:-1 group-title="⚽ 🏀 COLA TV", 247
-https://live05.yefpwmc.app/live/90865415_tsc.m3u8 
+https://live05.wecile.app/live/90865415.m3u8
 #EXTINF:-1 group-title="⚽ 🏀 COLA TV", BÍ ĐAO
-https://live05.yefpwmc.app/live/99121525_tsc.m3u8
+https://live05.wecile.app/live/99121525.m3u8
 #EXTINF:-1 group-title="⚽ 🏀 COLA TV", C2 
-https://live05.yefpwmc.app/live/08552895_tsc.m3u8 
+https://live05.wecile.app/live/08552895.m3u8 
 #EXTINF:-1 group-title="⚽ 🏀 COLA TV", CHANH MUỐI
-https://live05.yefpwmc.app/live/08552895_tsc.m3u8 
+https://live05.wecile.app/live/08552895.m3u8 
 #EXTINF:-1 group-title="⚽ 🏀 COLA TV", DR THANH 
-https://live05.yefpwmc.app/live/79665343_tsc.m3u8 
+https://live05.wecile.app/live/79665343.m3u8 
 #EXTINF:-1 group-title="⚽ 🏀 COLA TV", GIÀ LÀNG
-https://live05.yefpwmc.app/live/14830711_tsc.m3u8
+https://live05.wecile.app/live/14830711.m3u8
 #EXTINF:-1 group-title="⚽ 🏀 COLA TV", HỔ VẰN
-https://live05.yefpwmc.app/live/07428422_tsc.m3u8
+https://live05.wecile.app/live/07428422.m3u8
 #EXTINF:-1 group-title="⚽ 🏀 COLA TV", KHÔNG ĐỘ
-https://live05.yefpwmc.app/live/41943555_tsc.m3u8
+https://live05.wecile.app/live/41943555.m3u8
 #EXTINF:-1 group-title="⚽ 🏀 COLA TV", Ô LONG 
-https://live05.yefpwmc.app/live/97312754_tsc.m3u8 
+https://live05.wecile.app/live/97312754.m3u8 
 #EXTINF:-1 group-title="⚽ 🏀 COLA TV", RỒNG ĐỎ 
-https://live05.yefpwmc.app/live/88508431_tsc.m3u8 
-#EXTINF:-1 group-title="⚽ SOCOLIVE", SBTV TAP
-https://pull.niur.live/live/stream-9912041_lhd.m3u8?txSecret=f1516f9d7b1dc247c47b9603d2db8f69&txTime=6aa96d6f
-#EXTINF:-1 group-title="⚽ SOCOLIVE", SBTV ZIDANE
-https://pull.niues.live/live/stream-9912145_lhd.m3u8?auth_key=1789471270-0-0-07523fb3a2a8e78fe739352ee35ea807
-#EXTINF:-1 group-title="⚽ SOCOLIVE", SBTV RICKHANTER
-https://pull.niur.live/live/stream-9912122_lhd.m3u8?txSecret=e85c27caee3a995a56e7b01ca181aa52&txTime=6aa97079
-#EXTINF:-1 group-title="⚽ SOCOLIVE", SBTV CỦ CẢI
-https://pull.niues.live/live/stream-9912091_lhd.m3u8?auth_key=1789470545-0-0-b1cb8a065a5b66a58b07fa967761fd1c
-#EXTINF:-1 group-title="⚽ SOCOLIVE", SBTV TẠ BIÊN GIỚI
-https://pull.niues.live/live/stream-9912144_lhd.m3u8?auth_key=1791977601-0-0-7dddcb5258b845ad292a65b41511f69f
-#EXTINF:-1 group-title="⚽ SOCOLIVE", SBTV TOMIA
-https://pull.niues.live/live/stream-9912008_lhd.m3u8?auth_key=1791792799-0-0-1aa1f73aa5e5e72cac09ff7039f73010
-#EXTINF:-1 group-title="⚽ SOCOLIVE", SBTV THOMAS
-https://pull.niur.live/live/stream-414317_lhd.m3u8?txSecret=1bda2285ec5b44be39c386c971eec42b&txTime=6acd00df
-#EXTINF:-1 group-title="⚽ SOCOLIVE", SBTV LÃO LÂM
-https://pull.niues.live/live/stream-527384_lhd.m3u8?auth_key=1791796734-0-0-db21c357bcc8338d6ae8db200571872b
-#EXTINF:-1 group-title="⚽ SOCOLIVE", SBTV HEHE
+https://live05.wecile.app/live/88508431.m3u8 
+#EXTINF:-1 group-title="⚽ SOCOLIVE", ALEX
+https://pull.niues.live/live/stream-532081_lhd.m3u8?auth_key=1794394485-0-0-52f156da68edb2944bd0018b4830a908
+#EXTINF:-1 group-title="⚽ SOCOLIVE", ASHAHI
+https://pull.niues.live/live/stream-626841_lhd.m3u8?auth_key=1794389544-0-0-3d9272315b261e567e5b2f8bdf079557
+#EXTINF:-1 group-title="⚽ SOCOLIVE", BOSS
+https://pull.niues.live/live/stream-620504_lhd.m3u8?auth_key=1794392884-0-0-d7b4ddf0ef90c641de9b9950835f025f
+#EXTINF:-1 group-title="⚽ SOCOLIVE", COCA
+https://pull.niues.live/live/stream-327159_lhd.m3u8?auth_key=1794367260-0-0-43515820c8ffce44a64bc8284eef2f11
+#EXTINF:-1 group-title="⚽ SOCOLIVE", CHIVAS
+https://pull.niur.live/live/stream-485739_lhd.m3u8?txSecret=2e24d088e230a17083973a7dcaa1bd85&txTime=6af47c70
+#EXTINF:-1 group-title="⚽ SOCOLIVE", CR BƯỞI
+https://pull.niues.live/live/stream-387694_lhd.m3u8?auth_key=1795086686-0-0-880e0edaea7db372b64d1ca7d97ac324
+#EXTINF:-1 group-title="⚽ SOCOLIVE", CURRY
+https://pull.niues.live/live/stream-622240_lhd.m3u8?auth_key=1794394489-0-0-a11a66fce79a3b1e03e8fe1c305f6b1a
+#EXTINF:-1 group-title="⚽ SOCOLIVE", ENZO
+https://pull.niues.live/live/stream-380460_lhd.m3u8?auth_key=1794367261-0-0-392ea7a2e053acccd1deb5298d133617
+#EXTINF:-1 group-title="⚽ SOCOLIVE", HUCK
+https://pull.niues.live/live/stream-623653_lhd.m3u8?auth_key=1794392886-0-0-d97ea114d6844326c5299194533fce95
+#EXTINF:-1 group-title="⚽ SOCOLIVE", HEHE
 https://pull.niues.live/live/stream-622241_lhd.m3u8?auth_key=1789471277-0-0-040004d54bc7a71269059e014c40b916
-#EXTINF:-1 group-title="⚽ SOCOLIVE", SBTV CUỘI
-https://pull.niues.live/live/stream-9912146_lhd.m3u8?auth_key=1789470542-0-0-b6ffaf94d46f56b3f66c8554e0f5fdd2
-#EXTINF:-1 group-title="⚽ SOCOLIVE", SBTV ZOWIE
-https://pull.niues.live/live/stream-9912110_lhd.m3u8?auth_key=1789470535-0-0-8414e4ecedd66aff73f1cba921605375
-EXTINF:-1 group-title="⚽ SOCOLIVE", SBTV RAMBO
-https://pull.niur.live/live/stream-534055_lhd.m3u8?txSecret=ba5fe95dce391083523d74dff03885cb&txTime=6aa96ede
-#EXTINF:-1 group-title="⚽ SOCOLIVE", SBTV PEANUT
-https://pull.niues.live/live/stream-620084_lhd.m3u8?auth_key=1789470869-0-0-3f2f67821833a30148164dd820cd2edf
-#EXTINF:-1 group-title="⚽ SOCOLIVE", SBTV VOI
-https://pull.niues.live/live/stream-9912114_lhd.m3u8?auth_key=1789470870-0-0-5d3ca55aa58e47dd0142d462a154c9f9
-#EXTINF:-1 group-title="⚽ SOCOLIVE", SBTV BÚN ĐẬU
-https://pull.niues.live/live/stream-619561_lhd.m3u8?auth_key=1791796441-0-0-2d35d50b1e4a8908a52067ab6773113f
-#EXTINF:-1 group-title="⚽ SOCOLIVE", SBTV PIRLO
-https://pull.niur.live/live/stream-9912127_lhd.m3u8?txSecret=dc6e299fd97abe7f9e022c18fd66bc01&txTime=6aa96f46
-#EXTINF:-1 group-title="⚽ SOCOLIVE", SBTV VIP
-https://pull.niur.live/live/stream-491873_lhd.m3u8?txSecret=71c5b9653c5545161f3c163c441eeabf&txTime=6aa96f48
-#EXTINF:-1 group-title="⚽ SOCOLIVE", SBTV XO
-https://pull.niur.live/live/stream-9912132_lhd.m3u8?txSecret=4a2ae142f918b77553f157e101ab3251&txTime=6aa96f49
-#EXTINF:-1 group-title="⚽ SOCOLIVE", SBTV CÒ
-https://pull.niues.live/live/stream-9912008_lhd.m3u8?auth_key=1791792799-0-0-1aa1f73aa5e5e72cac09ff7039f73010
-#EXTINF:-1 group-title="⚽ SOCOLIVE", SBTV A MÂN
-https://pull.niues.live/live/stream-627718_lhd.m3u8?auth_key=1789470970-0-0-17c7088812e1c745a5f410f510014a65
-#EXTINF:-1 group-title="⚽ SOCOLIVE", SBTV PEWPEW
-https://pull.niur.live/live/stream-9912135_lhd.m3u8?txSecret=e6a61abf7a9b7fb6229ddcffcd001cf5&txTime=6accdcec
-#EXTINF:-1 group-title="⚽ SOCOLIVE", SBTV ROBBEN
-https://pull.niues.live/live/stream-527383_lhd.m3u8?auth_key=1789471175-0-0-b69d34c64dd9c2b842a2f5b104e53795
-#EXTINF:-1 group-title="⚽ SOCOLIVE", SBTV KENCHU
-https://pull.niues.live/live/stream-9912124_lhd.m3u8?auth_key=1789471178-0-0-35e334a318bfa608795cb7eaca43c0d9
-#EXTINF:-1 group-title="⚽ SOCOLIVE", SBTV GIÓ
-https://pull.niur.live/live/stream-321443_lhd.m3u8?txSecret=72a0b4d6f503bf0715f54aca7a18a4f2&txTime=6aa97020
-#EXTINF:-1 group-title="⚽ SOCOLIVE", SBTV NGƯỜI CÁ
-https://pull.niues.live/live/stream-9912143_lhd.m3u8?auth_key=1789471276-0-0-b9bc2a876018d57b7b6adfe29a349383
-#EXTINF:-1 group-title="⚽ SOCOLIVE", SBTV CR BƯỞI
-https://pull.niur.live/live/stream-387694_lhd.m3u8?txSecret=1ffe6f29b112fe153b6f849aa00ac4bf&txTime=6accec53
-#EXTINF:-1 group-title="⚽ SOCOLIVE", SBTV LUCAS
-https://pull.niues.live/live/stream-304148_lhd.m3u8?auth_key=1791796436-0-0-6c8d7abc85557c05f8a0a8af35e3e77e
-#EXTINF:-1 group-title="⚽ SOCOLIVE", SBTV KAN
-https://pull.niur.live/live/stream-283501_lhd.m3u8?txSecret=0a812c6f1f880dccb5d32e0eb1afa333&txTime=6aa970f8
-#EXTINF:-1 group-title="⚽ SOCOLIVE", SBTV TRÀ ĐÁ
-https://pull.niues.live/live/stream-603914_lhd.m3u8?auth_key=1789471401-0-0-1d5b5ef6a5971aade286046be35fc93d
-#EXTINF:-1 group-title="⚽ SOCOLIVE", SBTV A TÚ
-https://pull.niues.live/live/stream-9912130_lhd.m3u8?auth_key=1789471488-0-0-65cd52af40e41c8fb85331cb238b3264
-#EXTINF:-1 group-title="⚽ SOCOLIVE", SBTV XUÂN SƠN
-https://pull.niur.live/live/stream-501412_lhd.m3u8?txSecret=bcba068beefe66cc6633f579c0ee9d8a&txTime=6aa97152
-#EXTINF:-1 group-title="⚽ SOCOLIVE", SBTV HẢI THANH
-https://pull.niues.live/live/stream-9912119_lhd.m3u8?auth_key=1789471492-0-0-b4fb0e726f26246652e3f6a5f2a90097
-#EXTINF:-1 group-title="⚽ SOCOLIVE", SBTV LOGAN
-https://pull.niur.live/live/stream-552832_lhd.m3u8?txSecret=888598f6217e31fc8b75e1269fb0f52f&txTime=6aa97155
-#EXTINF:-1 group-title="⚽ SOCOLIVE", SBTV CÔNG CHẤT
-https://pull.niur.live/live/stream-291277_lhd.m3u8?txSecret=f7edbf0a85847821eb699dfeea7eadcc&txTime=6aa97157
-#EXTINF:-1 group-title="⚽ SOCOLIVE", SBTV NEKO
-https://pull.niues.live/live/stream-625920_lhd.m3u8?auth_key=1789471498-0-0-9b6e4b9567d48444e323070b81929f67
-#EXTINF:-1 group-title="⚽ SOCOLIVE", SBTV FIREMAN
-https://pull.niues.live/live/stream-991140_lhd.m3u8?auth_key=1791792801-0-0-8e450e2afe78ae9c74b0c5c628aa890f
-#EXTINF:-1 group-title="⚽ SOCOLIVE", SBTV HUNTER
-https://pull.niur.live/live/stream-558264_lhd.m3u8?txSecret=ed8e2faa21e825f9c21a08320a8674e0&txTime=6acce4be
-#EXTINF:-1 group-title="⚽ SOCOLIVE", SBTV BÉO
-https://pull.niur.live/live/stream-459401_lhd.m3u8?txSecret=9bb2cb86d9c8a17ec9bbeb5f203ca768&txTime=6acceb27
-#EXTINF:-1 group-title="⚽ SOCOLIVE", SBTV A WIN
-https://pull.niues.live/live/stream-536185_lhd.m3u8?auth_key=1791796442-0-0-d71ef6d9f9a01c1ec50cb981f887b068
-#EXTINF:-1 group-title="⚽ SOCOLIVE", SBTV CHIVAS
-https://pull.niur.live/live/stream-485739_lhd.m3u8?txSecret=cf8bd1881e5a158f6919838674774fb4&txTime=6accebf3
-#EXTINF:-1 group-title="⚽ SOCOLIVE", SBTV GIÓ
-https://pull.niur.live/live/stream-321443_lhd.m3u8?txSecret=097bbc5b4462d8c58c332f6ed1533045&txTime=6accebf7
-#EXTINF:-1 group-title="⚽ SOCOLIVE", SBTV ALEX
-https://pull.niues.live/live/stream-532081_lhd.m3u8?auth_key=1791796737-0-0-299eaa7b93b6d9f9357243e50a032299
-#EXTINF:-1 group-title="⚽ SOCOLIVE", SBTV HUCK
-https://pull.niues.live/live/stream-623653_lhd.m3u8?auth_key=1791796738-0-0-ee75a6e923f7c07264eef2925eb1064e
-#EXTINF:-1 group-title="⚽ SOCOLIVE", SBTV ASHAHI
-https://pull.niues.live/live/stream-626841_lhd.m3u8?auth_key=1791802005-0-0-7e0725500b64fa29720fd0c7ad2a14a0
-#EXTINF:-1 group-title="⚽ SOCOLIVE", SBTV A BỆU
-https://pull06.scstream.net/live/stream-9912142_lhd.flv?auth_key=1791974045-0-0-55be50dcec84cc7e7652ce18519acad1
-#EXTINF:-1 group-title="⚽ SOCOLIVE", SBTV BÉO
-https://pull.niur.live/live/stream-459401_lhd.m3u8?txSecret=0df044613331f9fe2a6ae5981e02c91c&txTime=6acfa268
-#EXTINF:-1 group-title="⚽ SOCOLIVE", SBTV TƯƠI
-https://pull.niues.live/live/stream-620797_lhd.m3u8?auth_key=1791974424-0-0-a5ff8829d0965496d289c349b9cb0745
-#EXTINF:-1 group-title="⚽ SOCOLIVE", SBTV YONE
-https://pull.niues.live/live/stream-372746_lhd.m3u8?auth_key=1791974425-0-0-9bf5b87b8cba8969153cdcd9e74dcbb4
-#EXTINF:-1 group-title="⚽ SOCOLIVE", SBTV CURRY
-https://pull.niues.live/live/stream-622240_lhd.m3u8?auth_key=1791977607-0-0-35946907ec990b33917cd871f5e174c6
-#EXTINF:-1 group-title="⚽ SOCOLIVE", SBTV A PÁO
-https://pull.niues.live/live/stream-235232_lhd.m3u8?auth_key=1791977606-0-0-435ef385569f81e584658f710d9a4a46
-#EXTINF:-1 group-title="⚽ SOCOLIVE", SBTV MESSI
-https://pull.niues.live/live/stream-9912142_lhd.m3u8?auth_key=1791977844-0-0-b486c19b0709a573990c1e88add64c5e
-#EXTINF:-1 group-title="⚽ SOCOLIVE", SBTV SAO LA
-https://pull.niues.live/live/stream-9912141_lhd.m3u8?auth_key=1791977842-0-0-009e8cdb7aa74ab41295a432b8092d6f
-#EXTINF:-1 group-title="⚽ SOCOLIVE", SBTV BOSS
-https://pull.niues.live/live/stream-620504_lhd.m3u8?auth_key=1791978035-0-0-8e50b74126696c86515f5c6ed8b6368e
-#EXTINF:-1 group-title="⚽ SOCOLIVE", SBTV ROSSI
-https://pull.niur.live/live/stream-9912102_lhd.m3u8?txSecret=af9df684c2750ff7b4d387bad8bd2d70&txTime=6acfb0ce
-#EXTINF:-1 group-title="⚽ SOCOLIVE", SBTV LOKA
+#EXTINF:-1 group-title="⚽ SOCOLIVE", HẢI THANH
+https://pull.niues.live/live/stream-527384_lhd.m3u8?auth_key=1794367104-0-0-a3f54083af3db6cc868f69e7374a1c70
+#EXTINF:-1 group-title="⚽ SOCOLIVE", JINWOO
+https://pull.niues.live/live/stream-603255_lhd.m3u8?auth_key=1795086103-0-0-861cb2748b02dadd525d96ce5e299208
+#EXTINF:-1 group-title="⚽ SOCOLIVE", KAN
+https://pull.niur.live/live/stream-283501_lhd.m3u8?txSecret=62ab7395309e02a6da88d1b9786a8d8b&txTime=6af4248b
+#EXTINF:-1 group-title="⚽ SOCOLIVE", KENCHU
+https://pull.niues.live/live/stream-9912124_lhd.m3u8?auth_key=1794389699-0-0-9c6eecfe1742f31ca964f74087447510
+#EXTINF:-1 group-title="⚽ SOCOLIVE", LÃO LÂM
+https://pull.niues.live/live/stream-9912110_lhd.m3u8?auth_key=1794367101-0-0-3786a9e5deeafa8ccbba83d3d652a507
+#EXTINF:-1 group-title="⚽ SOCOLIVE", LOKA
 https://pull.niues.live/live/stream-9912133_lhd.m3u8?auth_key=1791978112-0-0-e11e39314d7f18037f7f2c8968dd8c46
-#EXTINF:-1 group-title="⚽ SOCOLIVE", SBTV RAMBO
-https://pull.niur.live/live/stream-534055_lhd.m3u8?txSecret=ea1dc3671e3495b2ed458c5fea7d9c6c&txTime=6acfb138
-#EXTINF:-1 group-title="⚽ SOCOLIVE", SBTV VOI
-https://pull.niues.live/live/stream-620084_lhd.m3u8?auth_key=1791978251-0-0-4648d6ab622772b4be4fa1e0fd5ec025
-#EXTINF:-1 group-title="⚽ SOCOLIVE", SBTV KAN
-https://pull.niur.live/live/stream-283501_lhd.m3u8?txSecret=6b137b0f6010c55544d03fd53c435b7f&txTime=6acfb186
-#EXTINF:-1 group-title="⚽ SOCOLIVE", SBTV LION
-https://pull.niues.live/live/stream-603255_lhd.m3u8?auth_key=1791978368-0-0-50fe4b0d16a137668585601f603e566f
-#EXTINF:-1 group-title="⚽ SOCOLIVE", SBTV T REX
-https://pull.niues.live/live/stream-603255_lhd.m3u8?auth_key=1791978368-0-0-50fe4b0d16a137668585601f603e566f
-#EXTINF:-1 group-title="⚽ SOCOLIVE", SBTV KINH VÂN
-https://pull.niues.live/live/stream-623743_lhd.m3u8?auth_key=1791978434-0-0-9dd958d9f713d7fc8dbfcbb4f9c535ff
+#EXTINF:-1 group-title="⚽ SOCOLIVE", LOGAN
+https://pull.niur.live/live/stream-552832_lhd.m3u8?txSecret=888598f6217e31fc8b75e1269fb0f52f&txTime=6aa97155
+#EXTINF:-1 group-title="⚽ SOCOLIVE", MESSI
+https://pull.niues.live/live/stream-9912141_lhd.m3u8?auth_key=1794394484-0-0-8df002c1eab56250df34c1385943b075
+#EXTINF:-1 group-title="⚽ SOCOLIVE", PEANUT
+https://pull.niues.live/live/stream-620084_lhd.m3u8?auth_key=1794392881-0-0-1161210be1d4fd9192825cfb5dd086a7
+#EXTINF:-1 group-title="⚽ SOCOLIVE", PIRLO
+https://pull.niur.live/live/stream-9912127_lhd.m3u8?txSecret=a333ba98369e9e79e220a79d0ff1a9aa&txTime=6af42cb3
+#EXTINF:-1 group-title="⚽ SOCOLIVE", PEWPEW
+https://pull.niues.live/live/stream-9912135_lhd.m3u8?auth_key=1794389223-0-0-de49159f765db0f95b7e6108ebc5a00d
+#EXTINF:-1 group-title="⚽ SOCOLIVE", RAMBO
+https://pull.niur.live/live/stream-534055_lhd.m3u8?txSecret=a0170e90e1741de1c11d4256b7cf2ebc&txTime=6af48fc8
+#EXTINF:-1 group-title="⚽ SOCOLIVE", RICKHANTER
+https://pull.niur.live/live/stream-9912122_lhd.m3u8?txSecret=d00001624b448cfb837fa934aa786e0f&txTime=6aff1ea2
+#EXTINF:-1 group-title="⚽ SOCOLIVE", ROSI
+https://pull.niur.live/live/stream-9912102_lhd.m3u8?txSecret=2e6467910323455d5eb37d3f21fde7e1&txTime=6af42565
+#EXTINF:-1 group-title="⚽ SOCOLIVE", RYO
+https://pull.niur.live/live/stream-602019_lhd.m3u8?txSecret=d6303ef8c76c707dcd4349e0ca850b36&txTime=6af4897c
+#EXTINF:-1 group-title="⚽ SOCOLIVE", TAP
+https://pull.niues.live/live/stream-9912041_lhd.m3u8?auth_key=1794367257-0-0-acde65928d2ba2c55583a3260256ab5e
+#EXTINF:-1 group-title="⚽ SOCOLIVE", TOMIA
+https://pull.niues.live/live/stream-9912008_lhd.m3u8?auth_key=1794369113-0-0-0e0b270281235e14a187b8b249df5ffd
+#EXTINF:-1 group-title="⚽ SOCOLIVE", TYPN
+https://pull.niues.live/live/stream-9912009_lhd.m3u8?auth_key=1794367259-0-0-d95ff819bef3fc5524f2bb42011c7eab
+#EXTINF:-1 group-title="⚽ SOCOLIVE", VIP
+https://pull.niur.live/live/stream-491873_lhd.m3u8?txSecret=e02ccb1f316c81671bb207e468e1fa4f&txTime=6af47bb5
+#EXTINF:-1 group-title="⚽ SOCOLIVE", XO
+https://pull.niur.live/live/stream-9912132_lhd.m3u8?txSecret=831a639f33bfd5f3df68efe376ab5797&txTime=6af49042
+#EXTINF:-1 group-title="⚽ SOCOLIVE", YONE
+https://pull.niues.live/live/stream-372746_lhd.m3u8?auth_key=1794389346-0-0-dae291b1c6e6bf17a8bb311a6c55b070
+#EXTINF:-1 group-title="⚽ SOCOLIVE", ZIZOU
+https://pull.niues.live/live/stream-9912145_lhd.m3u8?auth_key=1794367258-0-0-28ab48dd47f174cdc726daeefd5855fa
+#EXTINF:-1 group-title="⚽ SOCOLIVE", A MÂN
+https://pull.niues.live/live/stream-627718_lhd.m3u8?auth_key=1794367092-0-0-7d179c5c885ba1c60a4a6b387cfed919
+#EXTINF:-1 group-title="⚽ SOCOLIVE", A MÂN
+https://pull.niues.live/live/stream-9912119_lhd.m3u8?auth_key=1794367107-0-0-531d71124eb4690b702bf0a7e1a637aa
+#EXTINF:-1 group-title="⚽ SOCOLIVE", A PÁO
+https://pull.niues.live/live/stream-235232_lhd.m3u8?auth_key=1794394598-0-0-28ee3276f5f121a926cab99120625d5f
+#EXTINF:-1 group-title="⚽ SOCOLIVE", A TINH
+https://pull.niur.live/live/stream-9912139_lhd.m3u8?txSecret=ee4a525033eee50edff1901242bfeedf&txTime=6af47ae0
+#EXTINF:-1 group-title="⚽ SOCOLIVE", A TÚ
+https://pull.niues.live/live/stream-9912130_lhd.m3u8?auth_key=1794394612-0-0-914c6881b75f4d4052837c3871cdad5e
+#EXTINF:-1 group-title="⚽ SOCOLIVE", BẢY
+https://pull.niues.live/live/stream-621843_lhd.m3u8?auth_key=1794394614-0-0-7093da2c5c061142423f48079fa88e50
+#EXTINF:-1 group-title="⚽ SOCOLIVE", BÉO
+https://pull.niur.live/live/stream-459401_lhd.m3u8?txSecret=fb385e872193c774a02aca8f5abcaf39&txTime=6af47adb
+#EXTINF:-1 group-title="⚽ SOCOLIVE", BLV ĐỐM
+https://pull.niur.live/live/stream-387694_lhd.m3u8?txSecret=760ea9457d4c87536d370b8d529749df&txTime=6af42cb7
+#EXTINF:-1 group-title="⚽ SOCOLIVE", BÚN ĐẬU
+https://pull.niues.live/live/stream-619561_lhd.m3u8?auth_key=1794389541-0-0-95a79c92ac95c698f35cb9b7c811c093
+#EXTINF:-1 group-title="⚽ SOCOLIVE", CÁO
+https://pull.niues.live/live/stream-597929_lhd.m3u8?auth_key=1794391737-0-0-d537167ad37d4770c94857436534efcc
+#EXTINF:-1 group-title="⚽ SOCOLIVE", CHAN ĐÊ
+https://pull.niues.live/live/stream-621887_lhd.m3u8?auth_key=1794389227-0-0-8a5220b29a8162dd7a3b3fe3188c1c22
+#EXTINF:-1 group-title="⚽ SOCOLIVE", CỦ CẢI
+https://pull.niues.live/live/stream-9912091_lhd.m3u8?auth_key=1795086533-0-0-c57ee8f053dbeee03956d4be40e1a673
+#EXTINF:-1 group-title="⚽ SOCOLIVE", CUỘI
+https://pull.niur.live/live/stream-9912146_lhd.m3u8?txSecret=c31fb0c1471e757a9c9ea09efb2fd639&txTime=6af42cb0
+#EXTINF:-1 group-title="⚽ SOCOLIVE", CÔNG CHẤT
+https://pull.niur.live/live/stream-291277_lhd.m3u8?txSecret=f7edbf0a85847821eb699dfeea7eadcc&txTime=6aa97157
+#EXTINF:-1 group-title="⚽ SOCOLIVE", ĐỐM
+https://pull.niues.live/live/stream-9912091_lhd.m3u8?auth_key=1794367098-0-0-1b5af5ecc6827e1977be02e8e73f3b28
+#EXTINF:-1 group-title="⚽ SOCOLIVE", GIÓ
+https://pull.niues.live/live/stream-321443_lhd.m3u8?auth_key=1794391733-0-0-51d6f97c5812ecddf5904f75702f1289
+#EXTINF:-1 group-title="⚽ SOCOLIVE", LÃO LÂM
+https://pull.niues.live/live/stream-527384_lhd.m3u8?auth_key=1794389134-0-0-8b4f87ef97b58a9f80f7951ab7e4bb28
+#EXTINF:-1 group-title="⚽ SOCOLIVE", BLV HẢI THANH
+https://pull.niues.live/live/stream-9912119_lhd.m3u8?auth_key=1794369449-0-0-3cbf402199e1ee190e7da015f05b46e1
+#EXTINF:-1 group-title="⚽ SOCOLIVE", KINH VÂN
+https://pull.niues.live/live/stream-623743_lhd.m3u8?auth_key=1795086271-0-0-1e6aead594d53fe6e5f4c3c9133316ea
+#EXTINF:-1 group-title="⚽ SOCOLIVE", SAO LA
+https://pull.niur.live/live/stream-9912140_lhd.m3u8?txSecret=64c9e72a9f553c68951c814000d7486b&txTime=6af48fc1
+#EXTINF:-1 group-title="⚽ SOCOLIVE", TẠ BIÊN GIỚI
+https://pull.niues.live/live/stream-9912144_lhd.m3u8?auth_key=1794389670-0-0-e05fae3a2ae09c193a1a71bfe09cae1b
+#EXTINF:-1 group-title="⚽ SOCOLIVE", THẠCH TÚ
+https://pull.niues.live/live/stream-9912116_lhd.m3u8?auth_key=1794394607-0-0-67d44d38655c32d533ea7ced0e804028
 #EXTINF:-1 group-title="🔴⚽ SPORTS ",Sky Sports Tennis HD 50 UK
 #EXTGRP:🔴 SPORTS
 http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/6546/index.m3u8
@@ -3152,3 +3165,61 @@ http://74.91.26.218:82/live/cctv15hd.m3u8
 https://cdn.qd.je/163189/cctv16
 #EXTINF:-1 group-title="🇨🇳| Trung Quốc" tvg-logo=" https://i.imgur.com/omJsYRq.png", CCTV17
 http://74.91.26.218:82/live/cctv17hd.m3u8
+#EXTINF:-1 group-title="📦 MOVIES", TVB VIỆT NAM
+https://amg01868-amg01868c3-tvbanywhere-us-4491.playouts.now.amagi.tv/playlist1080p.m3u8
+#EXTINF:-1 group-title="📦 MOVIES", CCTV6+
+http://74.91.26.218:82/live/cctv6hd.m3u8
+#EXTINF:-1 group-title="📦 MOVIES", CCTV7+
+http://74.91.26.218:82/live/cctv7hd.m3u8
+#EXTINF:-1 group-title="📦 MOVIES", KIX TV
+https://live.fptplay53.net/fnxhd2/kixhd_vhls.smil/chunklist.m3u8
+#EXTINF:-1 group-title="📦 MOVIES", KOREA MOVIES
+https://newidco-rakutenviki-2-eu.rakuten.wurl.tv/playlist.m3u8
+#EXTINF:-1 group-title="📦 MOVIES", RAKUTEN TV
+https://ff335120300e4742a2b135ee9a9e7df8.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-5983/master.m3u8
+#EXTINF:-1 group-title="📦 MOVIES", FX MOVIES
+https://fxtvhls.wns.live/hls/stream.m3u8
+#EXTINF:-1 group-title="📦 MOVIES", MOVIE BOX
+https://cdn4.skygo.mn/live/disk1/Moviebox/HLSv3-FTA/Moviebox.m3u8
+#EXTINF:-1 group-title="📦 MOVIES", Cinema
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/5051/index.m3u8
+#EXTINF:-1 group-title="📦 MOVIES", CINEMAX
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/6152/index.m3u8
+#EXTINF:-1 group-title="📦 MOVIES", HBO
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/7014/index.m3u8
+#EXTINF:-1 group-title="📦 MOVIES", HBO2
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/7005/index.m3u8
+#EXTINF:-1 group-title="📦 MOVIES", HBO3
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/6987/index.m3u8
+#EXTINF:-1 group-title="📦 MOVIES", HBO HD
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/19046/index.m3u8
+#EXTINF:-1 group-title="📦 MOVIES", HBO 2HD
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/19045/index.m3u8
+#EXTINF:-1 group-title="📦 MOVIES", HBO Mundi
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/19047/index.m3u8
+#EXTINF:-1 group-title="📦 MOVIES", HBO Plus
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/19048/index.m3u8
+#EXTINF:-1 group-title="📦 MOVIES", HBO Pop
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/19049/index.m3u8
+#EXTINF:-1 group-title="📦 MOVIES", HBO Signature
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/19050/index.m3u8
+#EXTINF:-1 group-title="📦 MOVIES", AXN White
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/6950/index.m3u8
+#EXTINF:-1 group-title="📦 MOVIES", AXN Black
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/6952/index.m3u8
+#EXTINF:-1 group-title="📦 MOVIES", AXN HD
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/7008/index.m3u8
+#EXTINF:-1 group-title="📦 MOVIES", Pro Cinema
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/6951/index.m3u8
+#EXTINF:-1 group-title="📦 MOVIES", SONY CINE
+https://a-cdn.klowdtv.com/live1/cine_720p/chunks.m3u8
+#EXTINF:-1 group-title="📦 MOVIES", Magic Action HD
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/18066/index.m3u8
+#EXTINF:-1 group-title="📦 MOVIES", VF Netflix
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/19427/index.m3u8
+#EXTINF:-1 group-title="📦 MOVIES", VF HBO
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/19428/index.m3u8
+#EXTINF:-1 group-title="📦 MOVIES", VF MARVEL
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/16051/index.m3u8
+#EXTINF:-1 group-title="📦 MOVIES", Z!Crime
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/14136/index.m3u8
